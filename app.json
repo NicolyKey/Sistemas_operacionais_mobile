@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "nicc2 Remote",
+    "slug": "nicc2-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#0f1115"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "O app usa a câmera para ler o QR code de pareamento com o PC."
+        }
+      ]
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocalNetworkUsageDescription": "O app procura o seu PC na rede local para conectar automaticamente."
+      }
+    },
+    "android": {
+      "package": "com.nicc2.remote"
+    }
+  }
+}
